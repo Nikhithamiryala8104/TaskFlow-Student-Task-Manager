@@ -164,6 +164,7 @@ Executed verification:
 - CORS accepted both `localhost:5173` and `127.0.0.1:5173`.
 - Health endpoint returned HTTP 200.
 - Protected task and dashboard routes rejected unauthenticated requests with HTTP 401.
+- Browser registration, task creation, listing, details, dashboard refresh, and deletion passed with local MongoDB.
 
 ## Code0 Usage
 

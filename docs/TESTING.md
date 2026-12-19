@@ -36,6 +36,9 @@ With MongoDB Server 9.0.9 running locally and `MONGODB_URI=mongodb://127.0.0.1:2
 - Dashboard statistics returned the database count.
 - Task deletion succeeded.
 - Browser screenshots were captured for the landing, registration, dashboard, task list, and add-task pages.
+- Browser registration was exercised on `http://127.0.0.1:5173/register`.
+- Browser task creation, task listing, task details, dashboard refresh, and deletion were exercised against the local API and MongoDB.
+- After browser deletion, dashboard totals returned to `0` and the task list displayed its empty state.
 
 ## Manual test checklist
 
