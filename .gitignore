@@ -1,0 +1,64 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+.DS_Store
+*** Add File: C:\Users\mirya\OneDrive\Desktop\mernstack project\README.md
+# TaskFlow - Student Task & Assignment Management System
+
+TaskFlow is a MERN-stack application for organizing academic assignments, projects, exams, and personal study tasks.
+
+## Technology
+
+- React, React Router, Axios
+- Node.js, Express
+- MongoDB, Mongoose
+- JWT authentication and bcrypt password hashing
+
+## Project Structure
+
+```text
+mernstack project/
+├── client/                  # React frontend
+│   ├── public/
+│   └── src/
+├── server/                  # Express backend
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── tests/
+│   └── utils/
+├── docs/
+├── screenshots/
+└── README.md
+```
+
+## Stage 1 Status
+
+The project structure and package manifests have been created. Backend implementation will be completed in the next stage.
+
+## Planned API
+
+Authentication:
+
+- `POST /api/auth/register`
+- `POST /api/auth/login`
+- `GET /api/auth/me`
+
+Tasks:
+
+- `POST /api/tasks`
+- `GET /api/tasks`
+- `GET /api/tasks/:id`
+- `PUT /api/tasks/:id`
+- `PATCH /api/tasks/:id/status`
+- `DELETE /api/tasks/:id`
+
+Dashboard:
+
+- `GET /api/dashboard/stats`
