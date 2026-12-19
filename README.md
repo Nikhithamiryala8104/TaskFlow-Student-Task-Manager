@@ -167,22 +167,23 @@ Executed verification:
 
 ## Code0 Usage
 
-Record only genuine Code0 usage in [the Code0 activity template](docs/CODE0-USAGE.md). Do not fabricate prompts or outcomes.
+This repository was developed with standard VS Code tools and GitHub Copilot assistance available in the session. The Code0 extension was not installed or verified during the implementation recorded here. [The Code0 usage record](docs/CODE0-USAGE.md) remains a submission checklist and must not be presented as completed until the applicant has used and documented the extension with genuine prompts and verified outcomes.
 
 ## Screenshots
 
-Add screenshots to [screenshots/](screenshots/):
+The repository includes screenshots in [screenshots/](screenshots/) for:
 
 - Landing page
-- Registration and login
+- Registration
 - Dashboard
 - Task list
-- Add and edit forms
-- Task details
+- Add-task form
 
 ## Demo
 
-Add deployed frontend and backend links here after deployment.
+No live public demo is deployed yet. The application is verified locally with MongoDB, React, and Express.
+
+Repository: https://github.com/Nikhithamiryala8104/TaskFlow-Student-Task-Manager
 
 ## GitHub Submission
 

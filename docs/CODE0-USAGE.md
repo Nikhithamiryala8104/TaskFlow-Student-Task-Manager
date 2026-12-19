@@ -1,6 +1,8 @@
 # Code0 VS Code Extension Usage Record
 
-> This template must describe actual development activity. Do not write entries until you have used Code0 for that activity.
+> Status: Not used or verified during this implementation. Do not fill the activity entries with invented prompts or results.
+
+Install and enable the mandatory Code0 VS Code extension, then replace the template below with real development activities.
 
 ## Activity record template
 
