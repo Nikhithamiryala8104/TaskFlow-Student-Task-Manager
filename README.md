@@ -168,7 +168,7 @@ Executed verification:
 
 ## Code0 Usage
 
-This repository was developed with standard VS Code tools and GitHub Copilot assistance available in the session. The Code0 extension was not installed or verified during the implementation recorded here. [The Code0 usage record](docs/CODE0-USAGE.md) remains a submission checklist and must not be presented as completed until the applicant has used and documented the extension with genuine prompts and verified outcomes.
+This repository was developed with standard VS Code tools and GitHub Copilot assistance available in the session. The Code0 extension (`frigga.code0`, v2.3.5) was installed for the project, but no real Code0 development activity was recorded. [The Code0 usage record](docs/CODE0-USAGE.md) remains a submission checklist and must not be presented as completed until the applicant has used and documented the extension with genuine prompts and verified outcomes.
 
 ## Screenshots
 
@@ -182,7 +182,7 @@ The repository includes screenshots in [screenshots/](screenshots/) for:
 
 ## Demo
 
-No live public demo is deployed yet. Deployment files are included for Vercel and Render:
+No live public demo is deployed yet because MongoDB Atlas, Render, and Vercel require active authenticated sessions and a database URI. Deployment files are included for Vercel and Render:
 
 - `client/vercel.json`: React Router SPA fallback
 - `render.yaml`: Express API service configuration

@@ -1,6 +1,6 @@
 # Code0 VS Code Extension Usage Record
 
-> Status: Not used or verified during this implementation. Do not fill the activity entries with invented prompts or results.
+> Status: Extension `frigga.code0` v2.3.5 is installed, but the extension was not used for any development activity during this implementation. Do not fill the activity entries with invented prompts or results.
 
 Install and enable the mandatory Code0 VS Code extension, then replace the template below with real development activities.
 
