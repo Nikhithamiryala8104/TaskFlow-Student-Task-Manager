@@ -179,6 +179,10 @@ The repository includes screenshots in [screenshots/](screenshots/) for:
 - Dashboard
 - Task list
 - Add-task form
+- Filled task form
+- Populated task list
+- Task details
+- Empty state after deletion
 
 ## Demo
 
@@ -216,7 +220,7 @@ git push -u origin main
 - No refresh-token rotation or server-side logout revocation.
 - No email verification or password reset.
 - Database-backed integration tests require a test database setup.
-- No production deployment configuration is included.
+- No live public deployment is active; deployment requires provider accounts and a MongoDB Atlas URI.
 
 ## Future Enhancements
 
