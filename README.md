@@ -181,7 +181,12 @@ The repository includes screenshots in [screenshots/](screenshots/) for:
 
 ## Demo
 
-No live public demo is deployed yet. The application is verified locally with MongoDB, React, and Express.
+No live public demo is deployed yet. Deployment files are included for Vercel and Render:
+
+- `client/vercel.json`: React Router SPA fallback
+- `render.yaml`: Express API service configuration
+
+After deployment, add the public frontend and backend URLs here.
 
 Repository: https://github.com/Nikhithamiryala8104/TaskFlow-Student-Task-Manager
 
